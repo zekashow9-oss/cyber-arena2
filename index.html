@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER ARENA — компьютерный клуб</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container navigation">
+        <a class="logo" href="#">CYBER<span>ARENA</span></a>
+        <nav>
+            <a href="#about">О клубе</a>
+            <a href="#equipment">Компьютеры</a>
+            <a href="#prices">Тарифы</a>
+            <a href="#booking">Заявка <span id="cart-count">0</span></a><a href="#contacts">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <p class="tag">Компьютерный клуб ООО «КИБОРГ»</p>
+            <h1>Твоя территория<br>для игры</h1>
+            <p>Мощные компьютеры, комфортные игровые места
+                и любимые игры вместе с друзьями.</p>
+            <a class="button" href="#prices">Выбрать тариф</a>
+            <a class="button secondary" href="#equipment">Наши ПК</a>
+        </div>
+    </section>
+
+    <section id="about" class="section container">
+        <h2>О нашем клубе</h2>
+        <p class="description">
+            CYBER ARENA — проект компьютерного клуба сети
+            ООО «КИБОРГ». Здесь можно провести время с друзьями,
+            потренироваться перед соревнованиями или поиграть
+            на производительном компьютере.
+        </p>
+
+        <div class="grid">
+            <article class="card">
+                <h3>24/7</h3>
+                <p>Предлагаемый круглосуточный режим работы.</p>
+            </article>
+            <article class="card">
+                <h3>240 Гц</h3>
+                <p>Игровые мониторы в VIP-зоне.</p>
+            </article>
+            <article class="card">
+                <h3>Комфорт</h3>
+                <p>Удобные кресла и игровая периферия.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="equipment" class="section container">
+        <h2>Игровые зоны</h2>
+        <div class="grid two">
+            <article class="card">
+                <span class="tag">STANDARD</span>
+                <h3>Стандартная зона</h3>
+                <ul>
+                    <li>Intel Core i5</li>
+                    <li>NVIDIA GeForce RTX 3060</li>
+                    <li>16 ГБ оперативной памяти</li>
+                    <li>Монитор 144 Гц</li>
+                    <li>Игровая клавиатура и мышь</li>
+                </ul>
+            </article>
+
+            <article class="card featured">
+                <span class="tag">VIP</span>
+                <h3>Премиальная зона</h3>
+                <ul>
+                    <li>Intel Core i7</li>
+                    <li>NVIDIA GeForce RTX 4070</li>
+                    <li>32 ГБ оперативной памяти</li>
+                    <li>Монитор 240 Гц</li>
+                    <li>Профессиональная периферия</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <section id="prices" class="section container">
+        <h2>Тарифы и абонементы</h2>
+        <p class="description">
+            Выбери подходящий пакет игрового времени.
+        </p>
+
+        <div class="grid">
+            <article class="card">
+                <h3>Стандарт</h3>
+                <p class="price">150 ₽ <small>/ час</small></p>
+                <p>Одно игровое место в стандартной зоне.</p>
+                <button class="button" type="button" data-tariff="1">Добавить</button><a class="button secondary" href="#standard">Подробнее</a>
+            </article>
+
+            <article class="card featured">
+                <h3>VIP</h3>
+                <p class="price">250 ₽ <small>/ час</small></p>
+                <p>Производительный компьютер и монитор 240 Гц.</p>
+                <button class="button" type="button" data-tariff="2">Добавить</button><a class="button secondary" href="#vip">Подробнее</a>
+            </article>
+
+            <article class="card">
+                <h3>Абонемент</h3>
+                <p class="price">1200 ₽</p>
+                <p>10 часов игры в стандартной зоне.</p>
+                <button class="button" type="button" data-tariff="3">Добавить</button><a class="button secondary" href="#pass">Подробнее</a>
+            </article>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2>Популярные игры</h2>
+        <div class="games">
+            <span>Counter-Strike 2</span>
+            <span>Dota 2</span>
+            <span>Valorant</span>
+            <span>Fortnite</span>
+            <span>Apex Legends</span>
+            <span>Minecraft</span>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2>Частые вопросы</h2>
+
+        <details>
+            <summary>Можно ли прийти компанией?</summary>
+            <p>Да. Для совместной игры предусмотрены соседние
+                игровые места. Наличие мест уточняется у администратора.</p>
+        </details>
+
+        <details>
+            <summary>Как приобрести абонемент?</summary>
+            <p>Выберите пакет игрового времени и обратитесь
+                к администратору клуба.</p>
+        </details>
+
+        <details>
+            <summary>Можно ли оплатить игровое время на сайте?</summary>
+            <p>В учебной версии сайта онлайн-оплата не подключена.
+                Предусмотрена оплата на стойке администратора.</p>
+        </details>
+    </section>
+
+    <section id="booking" class="section container">
+        <h2>Выбранные тарифы и заявка</h2>
+        <div class="booking-grid">
+            <div class="card"><h3>Выбранное игровое время</h3><div id="cart-list" aria-live="polite"></div><p class="price" id="total">0 ₽</p><p id="hours" class="description">0 часов</p><a class="button secondary" href="#prices">К тарифам</a></div>
+            <form id="booking-form" class="card"><h3>Заявка на игровое время</h3>
+                <label>Имя<input name="name" required minlength="2" maxlength="120" autocomplete="name"></label>
+                <label>Телефон или e-mail<input name="contact" required maxlength="160" autocomplete="off"></label>
+                <label>Желаемая дата посещения<input name="visit_date" type="date" required></label>
+                <label>Комментарий (необязательно)<textarea name="comment" maxlength="500" rows="2"></textarea></label>
+                <button class="button" type="submit">Проверить заявку</button>
+                <p class="muted">Учебный режим. Оплата, бронирование места и запись данных не выполняются.</p><output id="status" aria-live="polite"></output>
+            </form>
+        </div>
+    </section>
+    <section id="contacts" class="section container">
+        <div class="contact">
+            <h2>Посети CYBER ARENA</h2>
+            <p>Организация: ООО «КИБОРГ»</p>
+            <p>Сеть компьютерных клубов</p>
+            <p>Адрес и телефон уточняются у организации.</p>
+            <a class="button" href="#prices">Посмотреть тарифы</a>
+        </div>
+    </section>
+</main>
+
+<div id="standard" class="modal">
+    <div class="modal-content">
+        <a class="close" href="#prices">×</a>
+        <h2>Тариф «Стандарт»</h2>
+        <p>Стоимость: 150 рублей за час.</p>
+        <p>Для покупки обратитесь к администратору клуба.</p>
+        <a class="button" href="#contacts">Контакты</a>
+    </div>
+</div>
+
+<div id="vip" class="modal">
+    <div class="modal-content">
+        <a class="close" href="#prices">×</a>
+        <h2>Тариф VIP</h2>
+        <p>Стоимость: 250 рублей за час.</p>
+        <p>Для покупки обратитесь к администратору клуба.</p>
+        <a class="button" href="#contacts">Контакты</a>
+    </div>
+</div>
+
+<div id="pass" class="modal">
+    <div class="modal-content">
+        <a class="close" href="#prices">×</a>
+        <h2>Абонемент на 10 часов</h2>
+        <p>Стоимость: 1200 рублей.</p>
+        <p>Экономия относительно почасовой оплаты — 300 рублей.</p>
+        <a class="button" href="#contacts">Контакты</a>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>© 2026 CYBER ARENA | ООО «КИБОРГ»</p>
+        <p>Учебный проект. Цены и характеристики условные.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

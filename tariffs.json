@@ -1,0 +1,5 @@
+[
+  {"id":1,"name":"Стандарт","zone":"STANDARD","price":150,"hours":1},
+  {"id":2,"name":"VIP","zone":"VIP","price":250,"hours":1},
+  {"id":3,"name":"Абонемент","zone":"STANDARD","price":1200,"hours":10}
+]
